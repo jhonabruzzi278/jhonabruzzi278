@@ -25,16 +25,7 @@ Construyo sitios, aplicaciones y sistemas de gestión de principio a fin: interf
 
 ## 🔐 Así es el pipeline DevSecOps de NeoVirtual
 
-```mermaid
-flowchart LR
-    A([Commit]) --> B[Secretos<br>Gitleaks]
-    B --> C[Código<br>Bandit]
-    C --> D[Dependencias<br>pip-audit]
-    D --> E[Pruebas de<br>seguridad]
-    E --> F[Imagen y SBOM<br>Trivy]
-    F --> G[Staging]
-    G --> H([Ataque de prueba<br>OWASP ZAP])
-```
+<a href="https://github.com/jhonabruzzi278/neovirtual-devsecops"><img src="assets/pipeline.svg" alt="Commit, Gitleaks, Bandit, pip-audit, pruebas de seguridad, Trivy, staging y OWASP ZAP" width="100%"></a>
 
 ## 🛠️ Con qué trabajo
 
