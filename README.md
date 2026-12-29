@@ -11,17 +11,13 @@ Construyo sitios, aplicaciones y sistemas de gestión de principio a fin: interf
 ## 🚀 Proyectos
 
 <p align="center">
-  <a href="https://github.com/jhonabruzzi278/LineaTrade"><img src="assets/lineatrade.svg" alt="LineaTrade: bitácora de trading" width="410"></a>
   <a href="https://github.com/jhonabruzzi278/soly-platform-frontend"><img src="assets/soly.svg" alt="Soly Platform: CRM para barberías, spas y salones" width="410"></a>
   <a href="https://github.com/jhonabruzzi278/neovirtual-devsecops"><img src="assets/neovirtual.svg" alt="NeoVirtual DevSecOps: pipeline sin y con seguridad" width="410"></a>
   <a href="https://github.com/jhonabruzzi278/removin-main"><img src="assets/removin.svg" alt="Removin: imágenes con IA" width="410"></a>
   <a href="https://github.com/jhonabruzzi278/Minecraft-aws"><img src="assets/minecraft.svg" alt="Servidor de Minecraft en AWS" width="410"></a>
   <a href="https://github.com/jhonabruzzi278/tooldev"><img src="assets/tooldev.svg" alt="ToolDev: comparador de herramientas de desarrollo" width="410"></a>
+  <a href="https://github.com/jhonabruzzi278/QRVault"><img src="assets/qrvault.svg" alt="QRVault: etiquetas QR e inventario" width="410"></a>
 </p>
-
-### 👀 En vivo: [LineaTrade](https://lineartrade.vercel.app)
-
-<a href="https://lineartrade.vercel.app"><img src="assets/lineatrade-demo.png" alt="Página de inicio de LineaTrade" width="100%"></a>
 
 ## 🔐 Así es el pipeline DevSecOps de NeoVirtual
 
