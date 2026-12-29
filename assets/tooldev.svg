@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="224" viewBox="0 0 440 224" role="img" aria-label="ToolDev: Descubre y compara herramientas de desarrollo, en español e inglés. 196 herramientas en 7 categorías.">
+<rect x="1" y="1" width="438" height="222" rx="16" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+<rect x="28" y="1" width="80" height="5" rx="2.5" fill="#38bdf8"/>
+<g transform="translate(366 24)" fill="#38bdf8" color="#38bdf8"><path d="M3 3h11v11H3zM18 3h11v11H18zM33 3h11v11H33zM3 18h11v11H3zM18 18h11v11H18zM33 18h11v11H33z"/></g>
+<text x="28" y="54" font-size="25" font-weight="700" fill="#f0f6fc" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">ToolDev</text>
+<text x="28" y="94" font-size="16" fill="#c9d1d9" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">Descubre y compara herramientas</text><text x="28" y="120" font-size="16" fill="#c9d1d9" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">de desarrollo, en español e inglés.</text><text x="28" y="146" font-size="16" fill="#c9d1d9" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">196 herramientas en 7 categorías.</text>
+<rect x="28" y="176" width="65" height="26" rx="13" fill="#38bdf8" opacity="0.16"/><text x="60.5" y="194" font-size="13" font-weight="600" text-anchor="middle" fill="#38bdf8" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">Astro</text><rect x="101" y="176" width="106" height="26" rx="13" fill="#38bdf8" opacity="0.16"/><text x="154.0" y="194" font-size="13" font-weight="600" text-anchor="middle" fill="#38bdf8" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">TypeScript</text>
+</svg>

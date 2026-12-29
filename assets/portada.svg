@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Jonathan Guerra, desarrollador web, cloud y DevSecOps">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#24185c"/></linearGradient>
+<linearGradient id="nombre" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+<pattern id="puntos" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.3" fill="#ffffff" opacity="0.09"/></pattern>
+</defs>
+<style>
+.l{animation:aparece .4s ease-out both}
+.c{animation:parpadeo 1.1s steps(1) infinite}
+@keyframes aparece{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes parpadeo{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l,.c{animation:none}}
+</style>
+<rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="20" fill="url(#puntos)"/>
+<text x="64" y="112" font-size="22" fill="#a5b4fc" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">Hola, soy</text>
+<text x="60" y="176" font-size="60" font-weight="700" fill="url(#nombre)" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">Jonathan Guerra</text>
+<text x="64" y="222" font-size="23" fill="#e6edf3" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">Desarrollo web · Cloud · DevSecOps</text>
+<text x="64" y="258" font-size="17" fill="#8b949e" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif">De Cuba, hoy en Chile</text>
+<rect x="706" y="46" width="434" height="236" rx="14" fill="#0d1117" stroke="#30363d"/>
+<circle cx="732" cy="70" r="6" fill="#ff5f57"/><circle cx="752" cy="70" r="6" fill="#febc2e"/><circle cx="772" cy="70" r="6" fill="#28c840"/>
+<text class="l" style="font-family:Consolas,'SF Mono',Menlo,monospace;animation-delay:0.40s" x="730" y="112" font-size="17" fill="#7ee787">$ whoami</text><text class="l" style="font-family:Consolas,'SF Mono',Menlo,monospace;animation-delay:0.95s" x="730" y="141" font-size="17" fill="#e6edf3">desarrollador web · soporte IT</text><text class="l" style="font-family:Consolas,'SF Mono',Menlo,monospace;animation-delay:1.50s" x="730" y="170" font-size="17" fill="#7ee787">$ cat stack.txt</text><text class="l" style="font-family:Consolas,'SF Mono',Menlo,monospace;animation-delay:2.05s" x="730" y="199" font-size="17" fill="#e6edf3">TypeScript · React · AWS · Docker</text><text class="l" style="font-family:Consolas,'SF Mono',Menlo,monospace;animation-delay:2.60s" x="730" y="228" font-size="17" fill="#7ee787">$ ./desplegar.sh</text><text class="l" style="font-family:Consolas,'SF Mono',Menlo,monospace;animation-delay:3.15s" x="730" y="257" font-size="17" fill="#79c0ff">✓ pruebas  ✓ seguridad  ✓ listo</text>
+<rect class="c" x="730" y="272" width="10" height="3" fill="#7ee787"/>
+</svg>
